@@ -47,8 +47,8 @@
   },
   "spec": {
     "file": "netavark.spec",
-    "gost12": "b79ff94da18082357c11fb18455a5576998a716f9d0e00c3a221ddae471e0d21",
-    "preprocessed_sha256": "58897cb2f728fd50cdac6ff8ce47f6392e709c2d9c04a99db6001cfec37017f9",
-    "sha256": "6a7fb683764469a283f056e6bb280b676ef4ba92c30b38b2b30bbc76513b975f"
+    "gost12": "53a6ffe4a5d978fb69a36ddbf66614860cb43f96f85c80daadaa00f814c8b633",
+    "preprocessed_sha256": "e5adf9ed3a2b7e9a0597bf1277f4e93d9c5f5eedc02930ae14a54c3e1f412223",
+    "sha256": "ff74a03d8335727992869249abf7dc76d678a7b5e35aa81b01594cbfd1fdc684"
   }
 }

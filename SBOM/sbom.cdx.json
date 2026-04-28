@@ -27,11 +27,11 @@
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "6a7fb683764469a283f056e6bb280b676ef4ba92c30b38b2b30bbc76513b975f"
+          "value": "ff74a03d8335727992869249abf7dc76d678a7b5e35aa81b01594cbfd1fdc684"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "b8ff24a8876f002ce45affaa7189eb0fdb3ac41fe4b6c1b7d9c74238d200a8d4"
+          "value": "55373d0de47526d577b5079e15bdfb0055e82df580a9d0240d88503a87bf8014"
         }
       ],
       "purl": "pkg:rpm/netavark@1.17.1-1?epoch=1",
@@ -122,11 +122,11 @@
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "6a7fb683764469a283f056e6bb280b676ef4ba92c30b38b2b30bbc76513b975f"
+          "value": "ff74a03d8335727992869249abf7dc76d678a7b5e35aa81b01594cbfd1fdc684"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "b8ff24a8876f002ce45affaa7189eb0fdb3ac41fe4b6c1b7d9c74238d200a8d4"
+          "value": "55373d0de47526d577b5079e15bdfb0055e82df580a9d0240d88503a87bf8014"
         }
       ],
       "purl": "pkg:rpm/netavark@1.17.1-1?epoch=1",

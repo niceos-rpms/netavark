@@ -45,13 +45,13 @@
     }
   },
   "last_diff_summary": {
-    "has_changes": false,
+    "has_changes": true,
     "sources_added": 0,
     "sources_changed_same_name": 0,
     "sources_removed": 0,
-    "spec_changed": false
+    "spec_changed": true
   },
-  "lock_sha256": "b8ff24a8876f002ce45affaa7189eb0fdb3ac41fe4b6c1b7d9c74238d200a8d4",
+  "lock_sha256": "55373d0de47526d577b5079e15bdfb0055e82df580a9d0240d88503a87bf8014",
   "metadata_format": 2,
   "package_dir": "netavark",
   "package_dir_policy": "spec-basename",
@@ -104,12 +104,12 @@
   "spec": {
     "epoch": "1",
     "evr": "1:1.17.1-1",
-    "gost12": "b79ff94da18082357c11fb18455a5576998a716f9d0e00c3a221ddae471e0d21",
+    "gost12": "53a6ffe4a5d978fb69a36ddbf66614860cb43f96f85c80daadaa00f814c8b633",
     "license": "Apache-2.0 AND BSD-3-Clause AND MIT",
     "name_tag": "netavark",
-    "preprocessed_sha256": "58897cb2f728fd50cdac6ff8ce47f6392e709c2d9c04a99db6001cfec37017f9",
+    "preprocessed_sha256": "e5adf9ed3a2b7e9a0597bf1277f4e93d9c5f5eedc02930ae14a54c3e1f412223",
     "release": "1",
-    "sha256": "6a7fb683764469a283f056e6bb280b676ef4ba92c30b38b2b30bbc76513b975f",
+    "sha256": "ff74a03d8335727992869249abf7dc76d678a7b5e35aa81b01594cbfd1fdc684",
     "summary": "OCI container network stack",
     "url": "https://github.com/containers/netavark",
     "version": "1.17.1"

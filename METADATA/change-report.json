@@ -1,5 +1,10 @@
 {
-  "actions": [],
+  "actions": [
+    "source_added:v1.17.1.tar.gz",
+    "source_added:netavark-v1.17.1-vendor.tar.gz",
+    "lock_written",
+    "metadata_written"
+  ],
   "diff": {
     "package": "netavark",
     "package_fields": {
@@ -43,10 +48,10 @@
     },
     "spec": {
       "changed_vs_dst": false,
-      "changed_vs_lock": false,
-      "dst_sha256": "6a7fb683764469a283f056e6bb280b676ef4ba92c30b38b2b30bbc76513b975f",
+      "changed_vs_lock": true,
+      "dst_sha256": "ff74a03d8335727992869249abf7dc76d678a7b5e35aa81b01594cbfd1fdc684",
       "exists_in_core": true,
-      "new_sha256": "6a7fb683764469a283f056e6bb280b676ef4ba92c30b38b2b30bbc76513b975f",
+      "new_sha256": "ff74a03d8335727992869249abf7dc76d678a7b5e35aa81b01594cbfd1fdc684",
       "old_lock_sha256": "6a7fb683764469a283f056e6bb280b676ef4ba92c30b38b2b30bbc76513b975f"
     },
     "spec_file": "netavark.spec",
@@ -60,5 +65,5 @@
   },
   "mode": "update",
   "package": "netavark",
-  "run_id": "20260427T175349Z"
+  "run_id": "20260428T114320Z"
 }
