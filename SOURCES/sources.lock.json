@@ -6,28 +6,28 @@
   },
   "items": [
     {
-      "dst_name": "v1.17.1.tar.gz",
-      "gost12": "4b0c0121e6d23bab2b6d96bf6759853b7e0a14693e1178d54a17b8f61445c83a",
+      "dst_name": "v1.17.2.tar.gz",
+      "gost12": "2adcb3d725f06a9190ca7cb50382750e7307c3349fc2a87f7ad7b07348c5ede7",
       "index": 0,
       "kind": "Source",
-      "pool_path": "v1.17.1.tar.gz",
-      "remote_url": "https://github.com/containers/netavark/archive/v1.17.1.tar.gz",
-      "sha256": "22cdaea57490014c8faf029d0e2d585d9fddcfcb35fc342f812ba79b27d5d3d1",
-      "size": 182912,
-      "token": "https://github.com/containers/netavark/archive/v1.17.1.tar.gz",
-      "wanted": "v1.17.1.tar.gz"
+      "pool_path": "v1.17.2.tar.gz",
+      "remote_url": "https://github.com/containers/netavark/archive/v1.17.2.tar.gz",
+      "sha256": "284faa7cc525b869cbac4053e0a4127ac743ca7da1457c49fffb35558ea9c78d",
+      "size": 183961,
+      "token": "https://github.com/containers/netavark/archive/v1.17.2.tar.gz",
+      "wanted": "v1.17.2.tar.gz"
     },
     {
-      "dst_name": "netavark-v1.17.1-vendor.tar.gz",
-      "gost12": "e270b8c8b8a3f758e790347842a2bbfc6e9e46f0de05fcc5199e38f7b2e80a84",
+      "dst_name": "netavark-v1.17.2-vendor.tar.gz",
+      "gost12": "497bc2fe968fa2dd92dbe2d6fb7f3783e7142fbd9a0c8d274832a97a84b95d2b",
       "index": 1,
       "kind": "Source",
-      "pool_path": "netavark-v1.17.1-vendor.tar.gz",
-      "remote_url": "https://github.com/containers/netavark/releases/download/v1.17.1/netavark-v1.17.1-vendor.tar.gz",
-      "sha256": "75acc92b3e07adaa04b504d34becb279651178e453100f19dce710ef905d8793",
-      "size": 17711446,
-      "token": "https://github.com/containers/netavark/releases/download/v1.17.1/netavark-v1.17.1-vendor.tar.gz",
-      "wanted": "netavark-v1.17.1-vendor.tar.gz"
+      "pool_path": "netavark-v1.17.2-vendor.tar.gz",
+      "remote_url": "https://github.com/containers/netavark/releases/download/v1.17.2/netavark-v1.17.2-vendor.tar.gz",
+      "sha256": "afa8e99a9691ef6ea485d6cb6b1897684d9f8a26719deaa3cbf37b5f17198e6f",
+      "size": 17711355,
+      "token": "https://github.com/containers/netavark/releases/download/v1.17.2/netavark-v1.17.2-vendor.tar.gz",
+      "wanted": "netavark-v1.17.2-vendor.tar.gz"
     }
   ],
   "lock_format": 2,
@@ -35,10 +35,10 @@
     "dir": "netavark",
     "dir_policy": "spec-basename",
     "epoch": "1",
-    "evr": "1:1.17.1-1",
+    "evr": "1:1.17.2-1",
     "name": "netavark",
     "release": "1",
-    "version": "1.17.1"
+    "version": "1.17.2"
   },
   "rpmspec_context": {
     "defines": [],
@@ -47,8 +47,8 @@
   },
   "spec": {
     "file": "netavark.spec",
-    "gost12": "53a6ffe4a5d978fb69a36ddbf66614860cb43f96f85c80daadaa00f814c8b633",
-    "preprocessed_sha256": "e5adf9ed3a2b7e9a0597bf1277f4e93d9c5f5eedc02930ae14a54c3e1f412223",
-    "sha256": "ff74a03d8335727992869249abf7dc76d678a7b5e35aa81b01594cbfd1fdc684"
+    "gost12": "06ed5a723c8e3022f3cf1ec5803fed2b1b5527898228373d254247c6e2e7d69a",
+    "preprocessed_sha256": "7fa17c373813c20cc0f120996b36e95f80c8884ea46872a4a957cddb2bb35071",
+    "sha256": "f3e5d52e3e99c0b90a10f6e371a622d1f07fee0e9f3e2a6cce7cbc1c93b00774"
   }
 }

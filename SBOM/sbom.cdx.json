@@ -23,29 +23,29 @@
         },
         {
           "name": "niceos:evr",
-          "value": "1:1.17.1-1"
+          "value": "1:1.17.2-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "ff74a03d8335727992869249abf7dc76d678a7b5e35aa81b01594cbfd1fdc684"
+          "value": "f3e5d52e3e99c0b90a10f6e371a622d1f07fee0e9f3e2a6cce7cbc1c93b00774"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "55373d0de47526d577b5079e15bdfb0055e82df580a9d0240d88503a87bf8014"
+          "value": "37b008691e891074ced82745fea12794dfd5a316a2f5c63e8315da6aff6e20a3"
         }
       ],
-      "purl": "pkg:rpm/netavark@1.17.1-1?epoch=1",
+      "purl": "pkg:rpm/netavark@1.17.2-1?epoch=1",
       "type": "library",
-      "version": "1.17.1-1"
+      "version": "1.17.2-1"
     },
     {
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "22cdaea57490014c8faf029d0e2d585d9fddcfcb35fc342f812ba79b27d5d3d1"
+          "content": "284faa7cc525b869cbac4053e0a4127ac743ca7da1457c49fffb35558ea9c78d"
         }
       ],
-      "name": "v1.17.1.tar.gz",
+      "name": "v1.17.2.tar.gz",
       "properties": [
         {
           "name": "niceos:source_kind",
@@ -57,11 +57,11 @@
         },
         {
           "name": "niceos:source_token",
-          "value": "https://github.com/containers/netavark/archive/v1.17.1.tar.gz"
+          "value": "https://github.com/containers/netavark/archive/v1.17.2.tar.gz"
         },
         {
           "name": "niceos:pool_path",
-          "value": "v1.17.1.tar.gz"
+          "value": "v1.17.2.tar.gz"
         }
       ],
       "type": "file"
@@ -70,10 +70,10 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "75acc92b3e07adaa04b504d34becb279651178e453100f19dce710ef905d8793"
+          "content": "afa8e99a9691ef6ea485d6cb6b1897684d9f8a26719deaa3cbf37b5f17198e6f"
         }
       ],
-      "name": "netavark-v1.17.1-vendor.tar.gz",
+      "name": "netavark-v1.17.2-vendor.tar.gz",
       "properties": [
         {
           "name": "niceos:source_kind",
@@ -85,11 +85,11 @@
         },
         {
           "name": "niceos:source_token",
-          "value": "https://github.com/containers/netavark/releases/download/v1.17.1/netavark-v1.17.1-vendor.tar.gz"
+          "value": "https://github.com/containers/netavark/releases/download/v1.17.2/netavark-v1.17.2-vendor.tar.gz"
         },
         {
           "name": "niceos:pool_path",
-          "value": "netavark-v1.17.1-vendor.tar.gz"
+          "value": "netavark-v1.17.2-vendor.tar.gz"
         }
       ],
       "type": "file"
@@ -118,20 +118,20 @@
         },
         {
           "name": "niceos:evr",
-          "value": "1:1.17.1-1"
+          "value": "1:1.17.2-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "ff74a03d8335727992869249abf7dc76d678a7b5e35aa81b01594cbfd1fdc684"
+          "value": "f3e5d52e3e99c0b90a10f6e371a622d1f07fee0e9f3e2a6cce7cbc1c93b00774"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "55373d0de47526d577b5079e15bdfb0055e82df580a9d0240d88503a87bf8014"
+          "value": "37b008691e891074ced82745fea12794dfd5a316a2f5c63e8315da6aff6e20a3"
         }
       ],
-      "purl": "pkg:rpm/netavark@1.17.1-1?epoch=1",
+      "purl": "pkg:rpm/netavark@1.17.2-1?epoch=1",
       "type": "library",
-      "version": "1.17.1-1"
+      "version": "1.17.2-1"
     },
     "tools": [
       {
