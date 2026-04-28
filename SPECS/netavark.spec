@@ -12,7 +12,7 @@
 
 Name:           netavark
 Epoch:          1
-Version:        1.17.1
+Version:        1.17.2
 Release:        1%{?dist}
 Summary:        OCI container network stack
 Summary(ru):    Сетевой стек OCI-контейнеров
@@ -130,5 +130,10 @@ popd
 %{_unitdir}/%{name}-nftables-reload.service
 
 %changelog
+* Tue Apr 28 2026 ООО "НАЙС СОФТ ГРУПП" <niceos@ncsgp.ru> - 1.17.2-1
+- EN: - Update netavark to 1.17.2: fix MTU detection routing table bug and netlink serialization errors
+- RU: - Обновление netavark до 1.17.2: исправление ошибки определения MTU и ошибок сериализации netlink
+
+
 * Sun Jan 11 2026 NiceOS Team <niceos@ncsgp.ru> - 1.15.2-1
 - Initial build for NiceOS (Первая сборка для НАЙС.ОС)
